@@ -6,7 +6,7 @@ Neko is a Unofficial Manga Reader for MangaDex. Neko provides online and offline
 
 ## **This wiki contains additional information related to Neko app.**
 
-* [How Install Neko ?](Installation)
+* [How Install Neko ?](How Install Neko ?)
 * [FAQ](FAQ)
 * [how to report a bug/feature ?](how-to-report-a-bug/feature?)
 
