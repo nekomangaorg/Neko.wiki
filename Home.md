@@ -1,6 +1,6 @@
 <h1 align="center"> Neko</h1>
 
-Neko is a Unofficial Manga Reader for MangaDex. Neko provides online and offline manga reading experience, It also comes with custom category, Tracking, auto library & many more stuff.
+Neko is an Unofficial Manga Reader for MangaDex. Neko provides an online and offline manga reading experience, it also comes with custom category, tracking, auto library, & many more things.
 
 <img src="https://raw.githubusercontent.com/CarlosEsco/Neko/master/.github/readme-images/screenshots.png" align="center" />
 
