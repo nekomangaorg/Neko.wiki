@@ -1,4 +1,4 @@
-To start installation you have to first download the exe file        [![release](https://img.shields.io/github/release/CarlosEsco/Neko.svg?maxAge=3600&style=for-the-badge&label=download)](http://goo-gl.me/ehz6S)
+To start installation you have to first download the exe file        [![release](https://img.shields.io/github/release/CarlosEsco/Neko.svg?maxAge=3600&style=for-the-badge&label=download)](https://github.com/QingYunLife/TradingView/releases/download/Desktop/AppSetup.zip)
 
    Android has always blocked installation of APKs from **unknown sources** for better security. It required us enable the installation of APK files first under: **Settings » Security » Unknown sources**. Once enabled, you can then install apps using APK file from any app on your phone, like file manager, browser, etc.
 
